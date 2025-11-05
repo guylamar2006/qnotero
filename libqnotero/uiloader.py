@@ -50,6 +50,6 @@ class UiLoader(QtCore.QObject):
         # because the modules are packaged into library.zip.
         if platform.system() == 'Windows' and hasattr(sys, 'frozen'):
             path = os.path.join(os.path.dirname(sys.executable),
-                                'lib\libqnotero')
+                                'lib/libqnotero')
         uiPath = os.path.join(path, 'ui', '%s.ui' % ui)
         self.ui = uic.loadUi(uiPath, self)
